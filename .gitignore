@@ -1,0 +1,6 @@
+# 本機帳號密碼
+ch3_12/local_secrets.py
+
+# Python 暫存
+__pycache__/
+*.py[cod]
